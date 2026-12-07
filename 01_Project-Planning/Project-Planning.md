@@ -2,19 +2,27 @@
 
 1.3.1 Roles and responsibilities
 
-Fatin Nasuha (Project Manager & Problem Analyst)
+### Fatin Nasuha (Project Manager & Problem Analyst)
+
+![Fatin Nasuha](images/Fatin-Nasuha.png)
 
 Responsible for identifying problems in the existing consultation appointment process and explaining the justification for developing the proposed system.
 
-Rafiah Nabilah (System Analyst)
+### Rafiah Nabilah (System Analyst)
+
+![Rafiah Nabilah](images/Rafiah-Nabilah.png)
 
 Responsible for explaining the proposed system, identifying its modules and defining the project scope and limitations.
 
-NurFarisha (Requirements Analyst)
+### NurFarisha (Requirements Analyst)
+
+![NurFarisha](images/NurFarisha.png)
 
 Responsible for identifying stakeholders, gathering user requirements and documenting the functional requirements of the system.
 
-Aisyah Syafiah (System Designer)
+### Aisyah Syafiah (System Designer)
+
+![Aisyah Syafiah](images/Aisyah-Syafiah.png)
 
 Responsible for identifying non-functional requirements and preparing the Use Case Diagram to illustrate interactions between users and the system.
 
