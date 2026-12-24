@@ -17,3 +17,5 @@ A proposed web-based system for students and lecturers to manage consultation ap
 - [Milestone 2](05_Milestone-Reports/Milestone-2.pdf)
 
 ## Final Reports
+- [Consultation Appointment Report](06_Final-Report/CONSULTATION%20APPOINTMENT%20REPORT.pdf)
+- [References](06_Final-Report/References.md)
