@@ -18,4 +18,3 @@ A proposed web-based system for students and lecturers to manage consultation ap
 
 ## Final Reports
 - [Consultation Appointment Report](06_Final-Report/CONSULTATION%20APPOINTMENT%20REPORT.pdf)
-- [References](06_Final-Report/References.md)
